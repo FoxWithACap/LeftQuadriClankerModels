@@ -1,0 +1,225 @@
+ball race game
+
+SPOILER ALERT
+
+gameplay content
+
+some updates were skipped
+
+ball race game (in-game as BALL RACE game, abbreviated as brg) is a game made by circledude64. It is a simple "physics"1-driven ball racing game in which players select balls and watch them "race" across maps to the goal.
+Overview
+Gameplay
+
+ The game features a rather basic gameplay loop:
+
+ • The player selects 2 balls (with one allowing to put multiple in a race),
+
+ • then they press the "CONFIRM" button and select a map or paste a level code in,
+ • and watch the balls "race" to the finish line
+
+The point of the races is to see which of the selected balls reaches the goal and wins the race.
+
+The player can also use WASD or the arrow keys to pan the camera in a race.
+Maps
+
+ The maps are composed of walls, bouncers, breakables (which have varying health; balls always deal one damage per hit), water that slows balls down (with super float and steel being unaffected), lava (editor-only feature) that kills balls on contact, and secret goals.
+Interfaces
+Main menu
+
+ The main menu features
+
+ • a PLAY button (leads to the ball selection menu)
+
+ • credits with balls being named
+
+ • achievements (9) window
+
+ • a throbber ( what?) indicating that tracks are being downloaded
+
+ • and ball of the day
+
+ The ball selection menu offers 4 pages of buttons, arranged in a 9x3 manner (not all are occupied) with only an icon for the ball.
+Ball selection menu
+
+The first and second pages offer normal balls, the third has super balls, and the 4th has secret balls.
+Race menu
+
+ The race menu has 3 buttons:
+
+ • exit button (another one appears once a ball wins the race)
+
+ • camera button (follows one of the selected balls, odd behavior with multiple balls on one side)
+
+ • and pause button.
+Settings
+
+ The settings offer options to:
+
+ • have multiple of the same ball race
+
+ • unlock camera restriction on arena (always off when a custom map is imported)
+
+ • toggle music/ball sound effect
+
+ • have the ball texture rotate freely (always on for buff dagger and not buff dagger)
+
+ • FPS counter
+
+ • changing the background
+
+ • changing what tracks play
+
+ • having the selected balls not reset when exiting and re-entering the ball selection menu
+
+ • main article: secret goal
+
+ • weapons spinning around balls (that deal 1 damage to breakables)
+
+ • race modifiers
+Version history - 2026
+release 1 - 17.02
+
+ The game was released to the public.
+release 2 - 18.02
+
+ Adds one secret ball, one map and changes the bouncer's color to a gradient; it hasn't changed since.
+release 3 - 19.02
+
+ Adds swap and player along withother changes.
+release 4 - 20.02
+
+ Adds a new map.
+release 5 - 23.02
+
+ Adds multiple and a secret ball.
+release 5.2 - 09.03
+
+ "first release in 2 weeks"
+
+ Tweaked some balls and fixed a bug where stick did not stick.
+release 6 - 13.03
+
+ "pi day everyone!"
+
+ Adds pi, a new map and 3 settings.
+release 6.1 - 16.03
+
+ Adds secret goals.
+release 67 - 22.03
+
+ "added flail"
+
+ April Fools version.
+release 7 - 02.04
+
+ Adds 2 maps, 4 new balls (drone, omega; slab, transform), 1 new track and changed a few things.
+release 8 - 18.04
+
+ Adds fusions and a new map.
+release 8.2 - 23.04
+
+ Adds allball.
+release 9 - 25.04
+
+ Level editor is released.
+release 9.1 - 29.04
+
+ Adds ball descriptions.
+version 1.0/release 10 - 08.05
+
+ Adds super balls, code and thrust.
+
+ Switch to versioned numbering.
+version 1.1 - 12.05
+
+ Makes the game widescreen and adds attract, photo, raytrace, paranoid and a secret ball.
+version 1.19 - 02.06
+
+ Adds decorative weapons.
+version 1.3 - 10.06
+
+ Adds achievements, jump and super tennis ball.
+version 1.4 - 14.06
+
+ Adds whopper.
+version 1.5 - 19.06
+
+ Adds accelesquare, triangleplayer, heptaboost and superstar bolt, all secret goal balls.
+version 1.6 - 24.06
+
+ Fixes super balls' buttons being misaligned and adds netherrite hoe.
+version 1.61, whopper update part 2 - 30.06
+
+ Readds pi to the select menu after accidentally being made unselectable.
+version 1.62 - 06.07
+
+ Adds super random.
+version 1.65 - 24.08
+
+ Adds steel, DJ and prignitz.
+version 2.0 - 30.08
+
+ sine, code, raytrace, the noise, ons oo ja and aga are GONE, achievements and secret codes have changed.
+version 1.66 - 06.09
+
+ Adds eunch, tronkie and super paranoid.
+version 1.66Д - 12.09
+
+ Adds lava, 2 new maps and race modifiers.
+version 1.66🔵 - 19.09
+
+ "the blueing"
+
+Makes the game blue and replaces adjustable and grow with blue and green, repsectively.
+version 1.66Д.1 - 24.09
+
+ Fixes bugs found in 1.66🔵 and adds green and blue as secret goal balls.
+version 1.7 - 14.10
+
+ Adds a new secret code, a breakable health indication, among other changes.
+version 1.¾ - 25.10
+
+ Adds grid and changes intro sound.
+version 1.8 - 22.11
+
+ Adds EFFOC BALL and catalyst 2, more splashes, 2 new backgrounds, fixes a few bugs and changes water drag behavior.
+
+Version 1.801 is a patch; version 1.802 fixes and adds a few things.
+version 1.802 - 24.11
+
+ Adds a ☕️special☕️ button and changes water drag AGAIN among other things.
+version 1.9 - 22.11
+
+ Adds a "mod" option to fusions that changes ball behavior, a new weapon (key), and changes intro sound.
+Trivia
+
+ • ball race game's 'ancestor', Goal Racers, was 'killed' on 19.08.2026.
+
+• release 7.18 fixed multiple being misspelled as "mu i ltiple".
+
+• The splash texts have a wide topic spread, from "pineapple on pizza" to "manta ray simulator" to "certified buggy™ since 2026" and π to 6990 digits.
+
+• The first few balls are direct imports from Quadrilateral Breakers, specifically: Speedy, Grower, Sticky, Gravitron, Basic Ball and Duplicator (although duplicate doesn't multiply each time).
+
+• Some are coincidental in color, such as boost/Splodey or bolt/Poison.
+Footnotes
+
+1 2 movement directions (SX and SY)
+
+speed
+
+SPOILER ALERT
+
+lore content
+
+speed is the first ball by ID in BALL RACE game, and appears in speed's adventure and speed's adventure 2.
+Behavior
+BALL RACE game
+
+ speed increases its horizontal speed slightly in its current direction on hit.
+speed's adventure
+
+ speed is the game's main protagonist and the first playable character.
+speed's adventure 2
+
+ speed appears as an NPC, first being seen after accelerate is woken up by speed with a frying pan.
